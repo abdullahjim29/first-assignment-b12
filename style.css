@@ -1,0 +1,73 @@
+/* Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Raleway:wght@100..900&display=swap');
+
+
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Raleway", sans-serif;
+}
+
+/* shared component */
+
+.btn{
+    background-color: #4E47FF;
+    padding: 8px 20px;
+    border-radius: 5px;
+}
+
+#signUp{
+    color: white;
+    text-decoration: none;
+    }
+
+
+.navbar{
+    display: flex;
+    justify-content: center;
+    padding-top: 20px;
+}
+
+nav{
+    width: 90%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+#logo{
+    color: rgb(78, 71, 255);
+    font-weight: 900;
+    font-size: 32px;
+}
+
+.header-container{
+    background-image: url('/Assets/Hero-bg.png');
+    background-size: cover;
+    background-position: center;
+}
+
+#heading1{
+    width: 60%;
+    margin: 0 auto;
+    text-align: center;
+    color: black;
+    font-size: 50px;
+    margin-top: 100px;
+}
+
+.heading-content{
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding-bottom: 150px;
+}
+
+.focused{
+    width: 180px;
+    text-align: center;
+    margin-top: 20px;
+}
